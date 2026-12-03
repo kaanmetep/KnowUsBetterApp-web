@@ -86,10 +86,10 @@ export default async function JoinPage({ params }: PageProps) {
 
         <div className="mt-4">
           <Image
-            src="/images/girl-and-boy-hugging.png"
+            src="/images/hug.webp"
             alt="KnowUsBetter"
-            width={200}
-            height={150}
+            width={160}
+            height={211}
             className="mx-auto"
           />
         </div>

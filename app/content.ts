@@ -84,11 +84,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "What game modes are there?",
-          a: "There are 10+ ways to play. Answer the same questions and see how often you think alike, with categories from just met to years together, deep talks and intimacy. Know Me Well?: guess your partner's answers. Who Knows Better?: go head to head in a quiz. Plus Who's More Likely?, Rank It and Two Truths & a Lie.",
+          a: "There are 10+ ways to play. Answer the same questions and see how often you think alike, with categories from just met to years together, deep talks and intimacy. Know Me Well?: guess your partner's answers. Who Knows Better?: go head to head in a quiz. Draw It: draw a secret word and guess each other's drawing. On a Scale: place yourselves from 1 to 10 and see how close you land. Plus Who's More Likely?, Rank It, Two Truths & a Lie and a new Daily Analysis every day.",
         },
         {
           q: "Is KnowUsBetter free?",
-          a: "Yes. KnowUsBetter is free to download and needs no account or login. You get free coins every 4 hours, and optional coin packs are one-time purchases.",
+          a: "Yes. KnowUsBetter is free to download and needs no account or login. You get free coins every 4 hours. Optional coin packs are one-time purchases, and the optional weekly Unlimited pass opens every category for both of you.",
         },
         {
           q: "Can long-distance couples play?",
@@ -96,7 +96,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "What is the AI relationship report?",
-          a: "After a game you can unlock a personalized report based on your answers. It shows your strengths as a couple, where you differ, and the blind spots you still have about each other.",
+          a: "It's the Daily Analysis. Every 24 hours you both answer 8 questions on a new topic, each for yourself. Then AI writes an in-depth report about the two of you: where you think alike, where you differ and what helps each of you. Every chapter is saved to your archive.",
         },
         {
           q: "Who is KnowUsBetter for?",
@@ -214,11 +214,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Hangi oyun modları var?",
-          a: "10'dan fazla oynama şekli var. Aynı soruları cevaplayıp ne kadar aynı düşündüğünüzü görün; yeni tanışanlardan yıllardır birlikte olanlara, derin sohbetlerden yakınlığa kadar kategoriler var. Beni İyi Tanıyor musun?: partnerinin cevaplarını tahmin et. Kim Daha İyi Biliyor?: bilgi yarışmasında kafa kafaya. Bir de Kim Daha Yatkın?, Sırala Bakalım ve İki Doğru Bir Yalan.",
+          a: "10'dan fazla oynama şekli var. Aynı soruları cevaplayıp ne kadar aynı düşündüğünüzü görün; yeni tanışanlardan yıllardır birlikte olanlara, derin sohbetlerden yakınlığa kadar kategoriler var. Beni İyi Tanıyor musun?: partnerinin cevaplarını tahmin et. Kim Daha İyi Biliyor?: bilgi yarışmasında kafa kafaya. Çiz Bakalım: gizli kelimeyi çiz, birbirinizin çizimini tahmin edin. Ölçek: kendinizi 1'den 10'a kadar yerleştirin, ne kadar yakın düştüğünüzü görün. Bir de Kim Daha Yatkın?, Sırala Bakalım, İki Doğru Bir Yalan ve her gün yeni bir Günlük Analiz.",
         },
         {
           q: "KnowUsBetter ücretsiz mi?",
-          a: "Evet. KnowUsBetter'ı indirmek ücretsizdir ve hesap ya da üyelik gerekmez. Her 4 saatte bir ücretsiz jeton kazanırsın; isteğe bağlı jeton paketleri tek seferlik satın alımlardır.",
+          a: "Evet. KnowUsBetter'ı indirmek ücretsizdir ve hesap ya da üyelik gerekmez. Her 4 saatte bir ücretsiz jeton kazanırsın. İsteğe bağlı jeton paketleri tek seferlik satın alımlardır; isteğe bağlı haftalık Sınırsız paket ise ikiniz için de bütün kategorileri açar.",
         },
         {
           q: "Uzak mesafe ilişkisi olan çiftler oynayabilir mi?",
@@ -226,7 +226,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Yapay zeka ilişki raporu nedir?",
-          a: "Oyundan sonra cevaplarınıza göre kişiselleştirilmiş bir rapor açabilirsiniz. Rapor, çift olarak güçlü yönlerinizi, nerede ayrıştığınızı ve birbiriniz hakkında hâlâ bilmediğiniz noktaları gösterir.",
+          a: "Bu, Günlük Analiz. Her 24 saatte bir ikiniz de yeni bir konuda 8 soruyu kendiniz için cevaplarsınız. Ardından yapay zeka ikiniz hakkında derinlemesine bir rapor yazar: nerede aynı düşündüğünüzü, nerede ayrıştığınızı ve her birinize neyin iyi geldiğini. Her bölüm arşivinize kaydedilir.",
         },
         {
           q: "KnowUsBetter kimler için?",
@@ -344,11 +344,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "¿Qué modos de juego hay?",
-          a: "Hay más de 10 formas de jugar. Respondan las mismas preguntas y vean cuánto piensan igual, con categorías para recién conocidos, parejas de años, charlas profundas e intimidad. ¿Me Conoces Bien?: adivina las respuestas de tu pareja. ¿Quién Sabe Más?: compitan cara a cara en un quiz. Y además ¿Quién es más probable?, Ordénalo y Dos Verdades y una Mentira.",
+          a: "Hay más de 10 formas de jugar. Respondan las mismas preguntas y vean cuánto piensan igual, con categorías para recién conocidos, parejas de años, charlas profundas e intimidad. ¿Me Conoces Bien?: adivina las respuestas de tu pareja. ¿Quién Sabe Más?: compitan cara a cara en un quiz. ¡A dibujar!: dibuja una palabra secreta y adivinen el dibujo del otro. En una escala: ubíquense del 1 al 10 y vean qué tan cerca quedan. Y además ¿Quién es más probable?, Ordénalo, Dos Verdades y una Mentira y un nuevo Análisis Diario cada día.",
         },
         {
           q: "¿KnowUsBetter es gratis?",
-          a: "Sí. KnowUsBetter es gratis, sin cuenta ni registro. Recibes monedas gratis cada 4 horas y los paquetes de monedas opcionales son pagos únicos.",
+          a: "Sí. KnowUsBetter es gratis, sin cuenta ni registro. Recibes monedas gratis cada 4 horas. Los paquetes de monedas opcionales son pagos únicos, y el pase semanal Ilimitado, también opcional, abre todas las categorías para los dos.",
         },
         {
           q: "¿Pueden jugar parejas a distancia?",
@@ -356,7 +356,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "¿Qué es el informe de relación con IA?",
-          a: "Después de una partida pueden desbloquear un informe personalizado basado en sus respuestas: sus fortalezas como pareja, en qué se diferencian y los puntos ciegos que aún tienen sobre el otro.",
+          a: "Es el Análisis Diario. Cada 24 horas los dos responden 8 preguntas sobre un tema nuevo, cada uno por su cuenta. Luego la IA escribe un informe detallado sobre ustedes: en qué piensan igual, en qué se diferencian y qué le hace bien a cada uno. Cada capítulo se guarda en su archivo.",
         },
         {
           q: "¿Para quién es KnowUsBetter?",
@@ -474,11 +474,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Quais modos de jogo existem?",
-          a: "São mais de 10 jeitos de jogar. Respondam às mesmas perguntas e vejam o quanto pensam igual, com categorias para recém-conhecidos, casais de longa data, papo profundo e intimidade. Você Me Conhece Bem?: adivinhe as respostas do seu amor. Quem Sabe Mais?: disputem cara a cara num quiz. E ainda Quem É Mais Provável?, Ordena Aí e Duas Verdades e uma Mentira.",
+          a: "São mais de 10 jeitos de jogar. Respondam às mesmas perguntas e vejam o quanto pensam igual, com categorias para recém-conhecidos, casais de longa data, papo profundo e intimidade. Você Me Conhece Bem?: adivinhe as respostas do seu amor. Quem Sabe Mais?: disputem cara a cara num quiz. Desenha aí: desenhe uma palavra secreta e adivinhem o desenho um do outro. Numa escala: se coloquem de 1 a 10 e vejam o quanto ficam perto. E ainda Quem É Mais Provável?, Ordena Aí, Duas Verdades e uma Mentira e uma nova Análise Diária todo dia.",
         },
         {
           q: "O KnowUsBetter é grátis?",
-          a: "Sim. O KnowUsBetter é grátis para baixar e não precisa de conta nem login. Você ganha moedas grátis várias vezes ao dia, e os pacotes de moedas opcionais são compras únicas.",
+          a: "Sim. O KnowUsBetter é grátis para baixar e não precisa de conta nem login. Você ganha moedas grátis a cada 4 horas. Os pacotes de moedas opcionais são compras únicas, e o passe semanal Ilimitado, também opcional, libera todas as categorias para vocês dois.",
         },
         {
           q: "Casais à distância podem jogar?",
@@ -486,7 +486,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "O que é o relatório do relacionamento com IA?",
-          a: "Depois de uma partida, vocês podem desbloquear um relatório personalizado com base nas respostas. Ele mostra os pontos fortes do casal, onde vocês são diferentes e o que ainda não sabem um sobre o outro.",
+          a: "É a Análise Diária. A cada 24 horas, vocês dois respondem 8 perguntas sobre um tema novo, cada um por si. Depois a IA escreve um relatório aprofundado sobre vocês: onde pensam igual, onde são diferentes e o que faz bem a cada um. Cada capítulo fica salvo no arquivo de vocês.",
         },
         {
           q: "Para quem é o KnowUsBetter?",
@@ -604,11 +604,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Welche Spielmodi gibt es?",
-          a: "Es gibt über 10 Arten zu spielen. Beantwortet dieselben Fragen und seht, wie oft ihr gleich tickt, mit Kategorien von frisch kennengelernt bis lange zusammen, tiefgründigen Gesprächen und Intimität. „Wie gut kennst du mich?“: Errate die Antworten deines Schatzes. „Wer weiß mehr?“: Tretet im Quiz direkt gegeneinander an. Dazu „Wer würde eher?“, „Rangliste“ und „Zwei Wahrheiten, eine Lüge“.",
+          a: "Es gibt über 10 Arten zu spielen. Beantwortet dieselben Fragen und seht, wie oft ihr gleich tickt, mit Kategorien von frisch kennengelernt bis lange zusammen, tiefgründigen Gesprächen und Intimität. „Wie gut kennst du mich?“: Errate die Antworten deines Schatzes. „Wer weiß mehr?“: Tretet im Quiz direkt gegeneinander an. „Mal mal!“: Zeichne ein geheimes Wort und erratet gegenseitig eure Bilder. „Auf einer Skala“: Ordnet euch von 1 bis 10 ein und seht, wie nah ihr beieinander liegt. Dazu „Wer würde eher?“, „Rangliste“, „Zwei Wahrheiten, eine Lüge“ und jeden Tag eine neue „Tägliche Analyse“.",
         },
         {
           q: "Ist KnowUsBetter kostenlos?",
-          a: "Ja. KnowUsBetter kannst du kostenlos laden, ganz ohne Konto oder Anmeldung. Alle 4 Stunden gibt es Gratis-Münzen, und optionale Münzpakete sind Einmalkäufe.",
+          a: "Ja. KnowUsBetter kannst du kostenlos laden, ganz ohne Konto oder Anmeldung. Alle 4 Stunden gibt es Gratis-Münzen. Optionale Münzpakete sind Einmalkäufe, und der optionale Wochenpass „Unbegrenzt“ schaltet alle Kategorien für euch beide frei.",
         },
         {
           q: "Können Paare in einer Fernbeziehung spielen?",
@@ -616,7 +616,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Was ist die Beziehungsanalyse mit KI?",
-          a: "Nach einem Spiel könnt ihr eine persönliche Analyse auf Basis eurer Antworten freischalten. Sie zeigt eure Stärken als Paar, wo ihr verschieden tickt und was ihr übereinander noch nicht wisst.",
+          a: "Das ist die Tägliche Analyse. Alle 24 Stunden beantwortet ihr beide 8 Fragen zu einem neuen Thema, jeder für sich. Danach schreibt die KI einen ausführlichen Bericht über euch zwei: wo ihr gleich denkt, wo ihr verschieden seid und was jedem von euch guttut. Jedes Kapitel wird in eurem Archiv gespeichert.",
         },
         {
           q: "Für wen ist KnowUsBetter?",
@@ -734,11 +734,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Quali modalità di gioco ci sono?",
-          a: "Ci sono più di 10 modi di giocare. Rispondete alle stesse domande e scoprite quanto la pensate allo stesso modo, con categorie per chi si conosce da poco, per chi sta insieme da tanto, per i discorsi profondi e l'intimità. «Quanto mi conosci?»: indovina le risposte del tuo amore. «Chi ne sa di più?»: sfidatevi faccia a faccia in un quiz. E poi «Chi è più probabile che…?», «Metti in ordine» e «Due verità e una bugia».",
+          a: "Ci sono più di 10 modi di giocare. Rispondete alle stesse domande e scoprite quanto la pensate allo stesso modo, con categorie per chi si conosce da poco, per chi sta insieme da tanto, per i discorsi profondi e l'intimità. «Quanto mi conosci?»: indovina le risposte del tuo amore. «Chi ne sa di più?»: sfidatevi faccia a faccia in un quiz. «Disegna!»: disegna una parola segreta e indovinate i disegni l'uno dell'altra. «Su una scala»: collocatevi da 1 a 10 e guardate quanto siete vicini. E poi «Chi è più probabile che…?», «Metti in ordine», «Due verità e una bugia» e ogni giorno una nuova Analisi del giorno.",
         },
         {
           q: "KnowUsBetter è gratis?",
-          a: "Sì. KnowUsBetter si scarica gratis e non richiede account né login. Ricevi monete gratis ogni 4 ore, e i pacchetti di monete facoltativi sono acquisti una tantum.",
+          a: "Sì. KnowUsBetter si scarica gratis e non richiede account né login. Ricevi monete gratis ogni 4 ore. I pacchetti di monete facoltativi sono acquisti una tantum, e il pass settimanale Unlimited, anch'esso facoltativo, sblocca tutte le categorie per tutti e due.",
         },
         {
           q: "Possono giocare le coppie a distanza?",
@@ -746,7 +746,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Che cos'è l'analisi della relazione con l'IA?",
-          a: "Dopo una partita potete sbloccare un report personalizzato basato sulle vostre risposte. Mostra i vostri punti di forza come coppia, dove la pensate in modo diverso e cosa vi sfugge ancora dell'altra persona.",
+          a: "È l'Analisi del giorno. Ogni 24 ore rispondete tutti e due a 8 domande su un tema nuovo, ognuno per conto suo. Poi l'IA scrive un report approfondito su di voi: dove la pensate allo stesso modo, dove siete diversi e cosa fa bene a ognuno di voi. Ogni capitolo resta salvato nel vostro archivio.",
         },
         {
           q: "Per chi è KnowUsBetter?",
@@ -864,11 +864,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Jakie są tryby gry?",
-          a: "Jest ponad 10 sposobów na grę. Odpowiadajcie na te same pytania i sprawdźcie, jak często myślicie podobnie – są kategorie dla par, które dopiero się poznają, par z długim stażem, na głębokie rozmowy i o intymności. „Jak dobrze mnie znasz?”: zgadnij odpowiedzi swojej drugiej połówki. „Kto wie więcej?”: zmierzcie się w quizie łeb w łeb. A do tego „Kto z was prędzej?”, „Ułóż ranking” i „Dwie prawdy, jedno kłamstwo”.",
+          a: "Jest ponad 10 sposobów na grę. Odpowiadajcie na te same pytania i sprawdźcie, jak często myślicie podobnie – są kategorie dla par, które dopiero się poznają, par z długim stażem, na głębokie rozmowy i o intymności. „Jak dobrze mnie znasz?”: zgadnij odpowiedzi swojej drugiej połówki. „Kto wie więcej?”: zmierzcie się w quizie łeb w łeb. „Rysuj!”: narysuj tajne słowo i zgadujcie nawzajem swoje rysunki. „Na skali”: ustawcie się od 1 do 10 i zobaczcie, jak blisko siebie jesteście. A do tego „Kto z was prędzej?”, „Ułóż ranking”, „Dwie prawdy, jedno kłamstwo” i nowa „Codzienna analiza” każdego dnia.",
         },
         {
           q: "Czy KnowUsBetter jest za darmo?",
-          a: "Tak. KnowUsBetter można pobrać za darmo i nie trzeba zakładać konta ani się logować. Co 4 godziny dostajesz darmowe monety, a opcjonalne pakiety monet to jednorazowe zakupy.",
+          a: "Tak. KnowUsBetter można pobrać za darmo i nie trzeba zakładać konta ani się logować. Co 4 godziny dostajesz darmowe monety. Opcjonalne pakiety monet to jednorazowe zakupy, a opcjonalna tygodniowa przepustka „Bez limitu” odblokowuje wszystkie kategorie dla was obojga.",
         },
         {
           q: "Czy mogą grać pary w związku na odległość?",
@@ -876,7 +876,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Czym jest raport AI o związku?",
-          a: "Po grze możecie odblokować spersonalizowany raport oparty na waszych odpowiedziach. Pokazuje wasze mocne strony jako pary, różnice między wami i to, czego wciąż o sobie nie wiecie.",
+          a: "To Codzienna analiza. Co 24 godziny oboje odpowiadacie na 8 pytań na nowy temat, każde za siebie. Potem AI pisze szczegółowy raport o was dwojgu: gdzie myślicie podobnie, czym się różnicie i co pomaga każdemu z was. Każdy rozdział zostaje zapisany w waszym archiwum.",
         },
         {
           q: "Dla kogo jest KnowUsBetter?",
@@ -994,11 +994,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Quels sont les modes de jeu ?",
-          a: "Il y a plus de 10 façons de jouer. Répondez aux mêmes questions et voyez à quel point vous pensez pareil, avec des catégories qui vont de la première rencontre aux années de couple, en passant par les discussions profondes et l'intimité. « Tu me connais bien ? » : devine les réponses de ta moitié. « Qui en sait le plus ? » : affrontez-vous dans un quiz. Et aussi « Qui de vous deux ? », « Classe-les » et « Deux vérités, un mensonge ».",
+          a: "Il y a plus de 10 façons de jouer. Répondez aux mêmes questions et voyez à quel point vous pensez pareil, avec des catégories qui vont de la première rencontre aux années de couple, en passant par les discussions profondes et l'intimité. « Tu me connais bien ? » : devine les réponses de ta moitié. « Qui en sait le plus ? » : affrontez-vous dans un quiz. « Dessine ! » : dessine un mot secret et devinez le dessin de l'autre. « Sur une échelle » : placez-vous de 1 à 10 et voyez à quel point vous êtes proches. Et aussi « Qui de vous deux ? », « Classe-les », « Deux vérités, un mensonge » et chaque jour une nouvelle Analyse du jour.",
         },
         {
           q: "KnowUsBetter est gratuit ?",
-          a: "Oui. KnowUsBetter se télécharge gratuitement, sans compte ni inscription. Tu reçois des pièces gratuites toutes les 4 heures, et les packs de pièces optionnels sont des achats uniques.",
+          a: "Oui. KnowUsBetter se télécharge gratuitement, sans compte ni inscription. Tu reçois des pièces gratuites toutes les 4 heures. Les packs de pièces optionnels sont des achats uniques, et le pass hebdomadaire Illimité, lui aussi optionnel, ouvre toutes les catégories pour vous deux.",
         },
         {
           q: "Les couples à distance peuvent jouer ?",
@@ -1006,7 +1006,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "C'est quoi, l'analyse de couple par l'IA ?",
-          a: "Après une partie, vous pouvez débloquer une analyse personnalisée à partir de vos réponses. Elle montre vos forces en tant que couple, là où vous divergez et ce que vous ne savez pas encore sur vous deux.",
+          a: "C'est l'Analyse du jour. Toutes les 24 heures, vous répondez chacun de votre côté à 8 questions sur un nouveau thème. Ensuite, l'IA écrit un rapport approfondi sur vous deux : là où vous pensez pareil, là où vous êtes différents et ce qui fait du bien à chacun. Chaque chapitre est enregistré dans vos archives.",
         },
         {
           q: "KnowUsBetter, c'est pour qui ?",
@@ -1124,11 +1124,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "どんなゲームモードがある？",
-          a: "遊び方は10種類以上。同じ質問に答えて、どれだけ考えが同じかをチェックするモードには、出会ったばかりのふたりから長続きカップル、深いトーク、親密さまで、いろいろなカテゴリーがあります。「私のこと知ってる？」：恋人の答えを当てよう。「どっちが物知り？」：クイズで真っ向勝負。ほかにも「どっちがしそう？」「ランキング」「2つの真実と1つのウソ」があります。",
+          a: "遊び方は10種類以上。同じ質問に答えて、どれだけ考えが同じかをチェックするモードには、出会ったばかりのふたりから長続きカップル、深いトーク、親密さまで、いろいろなカテゴリーがあります。「私のこと知ってる？」：恋人の答えを当てよう。「どっちが物知り？」：クイズで真っ向勝負。「お絵かき」：ひみつのお題を描いて、相手の絵を当てよう。「どのくらい？」：1から10で自分たちを表して、どれだけ近いか見てみよう。ほかにも「どっちがしそう？」「ランキング」「2つの真実と1つのウソ」、そして毎日新しい「今日の分析」があります。",
         },
         {
           q: "KnowUsBetterは無料？",
-          a: "はい。KnowUsBetterは無料でダウンロードでき、アカウント登録もログインも不要です。4時間ごとに無料コインがもらえて、オプションのコインパックは買い切りです。",
+          a: "はい。KnowUsBetterは無料でダウンロードでき、アカウント登録もログインも不要です。4時間ごとに無料コインがもらえます。オプションのコインパックは買い切りで、オプションの週間パス「無制限」ならふたりともすべてのカテゴリーで遊べます。",
         },
         {
           q: "遠距離カップルでも遊べる？",
@@ -1136,7 +1136,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "AIの関係分析って？",
-          a: "ゲームのあと、ふたりの答えをもとにしたパーソナルな分析を開けます。カップルとしての強み、考え方が違うところ、まだお互いに知らない一面がわかります。",
+          a: "それが「今日の分析」です。24時間ごとに、新しいテーマの質問8問にそれぞれ自分のことを答えます。そのあとAIが、ふたりについての詳しいレポートを書きます。考えが同じところ、違うところ、それぞれに効くこと。どのチャプターもアーカイブに保存されます。",
         },
         {
           q: "どんな人向け？",
@@ -1254,11 +1254,11 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Welke spelmodi zijn er?",
-          a: "Er zijn meer dan 10 manieren om te spelen. Beantwoord dezelfde vragen en zie hoe vaak jullie hetzelfde denken, met categorieën van net leren kennen tot al lang samen, diepe gesprekken en intimiteit. “Ken je mij?”: raad de antwoorden van je partner. “Wie weet meer?”: neem het in een quiz tegen elkaar op. En verder “Wie zou eerder…?”, “Zet in volgorde” en “Twee waarheden, één leugen”.",
+          a: "Er zijn meer dan 10 manieren om te spelen. Beantwoord dezelfde vragen en zie hoe vaak jullie hetzelfde denken, met categorieën van net leren kennen tot al lang samen, diepe gesprekken en intimiteit. “Ken je mij?”: raad de antwoorden van je partner. “Wie weet meer?”: neem het in een quiz tegen elkaar op. “Teken het!”: teken een geheim woord en raad elkaars tekening. “Op een schaal”: zet jezelf op een schaal van 1 tot 10 en zie hoe dicht jullie bij elkaar zitten. En verder “Wie zou eerder…?”, “Zet in volgorde”, “Twee waarheden, één leugen” en elke dag een nieuwe Dagelijkse analyse.",
         },
         {
           q: "Is KnowUsBetter gratis?",
-          a: "Ja. KnowUsBetter download je gratis, zonder account of inloggen. Elke 4 uur krijg je gratis munten, en optionele muntpakketten zijn eenmalige aankopen.",
+          a: "Ja. KnowUsBetter download je gratis, zonder account of inloggen. Elke 4 uur krijg je gratis munten. Optionele muntpakketten zijn eenmalige aankopen, en de optionele weekpas Onbeperkt opent alle categorieën voor jullie allebei.",
         },
         {
           q: "Kunnen koppels met een lange-afstandsrelatie spelen?",
@@ -1266,7 +1266,7 @@ export const COPY: Record<Lang, Copy> = {
         },
         {
           q: "Wat is de relatieanalyse met AI?",
-          a: "Na een spel kunnen jullie een persoonlijke analyse ontgrendelen op basis van jullie antwoorden. Die laat zien wat jullie sterke punten als koppel zijn, waar jullie verschillen en wat jullie nog niet van elkaar weten.",
+          a: "Dat is de Dagelijkse analyse. Elke 24 uur beantwoorden jullie allebei 8 vragen over een nieuw onderwerp, ieder voor zichzelf. Daarna schrijft AI een uitgebreid rapport over jullie twee: waar jullie hetzelfde denken, waar jullie verschillen en wat ieder van jullie goeddoet. Elk hoofdstuk wordt bewaard in jullie archief.",
         },
         {
           q: "Voor wie is KnowUsBetter?",
