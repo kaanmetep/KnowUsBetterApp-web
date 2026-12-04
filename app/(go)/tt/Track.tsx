@@ -1,13 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { sendEvent } from "../posthog";
 
-/* PostHog events without the SDK (keeps the page tiny):
-   bio_page_view on load, bio_download_click on any [data-download] tap, and
-   bio_open_failed when an in-app browser swallowed that tap.
-   Same project as the app; phc_ keys are public by design. */
-const POSTHOG_KEY = "phc_rodAQxcicWjwhx6vJyYKMzmg9hrBqgCqq48ZBT4Scs97";
-const POSTHOG_URL = "https://us.i.posthog.com/i/v0/e/";
+/* bio_page_view on load, bio_download_click on any [data-download] tap, and
+   bio_open_failed when an in-app browser swallowed that tap. */
 
 /* When the App Store opens, the page is hidden (or the window blurs) within a
    moment. If it is still in front after this long, the webview blocked it. */
@@ -24,44 +21,11 @@ type Props = {
   previewGuide: boolean;
 };
 
-function visitorId() {
-  try {
-    const saved = localStorage.getItem("kub_vid");
-    if (saved) return saved;
-    const id = crypto.randomUUID();
-    localStorage.setItem("kub_vid", id);
-    return id;
-  } catch {
-    return Math.random().toString(36).slice(2);
-  }
-}
-
 export default function Track({ platform, inApp, source, lang, guide, previewGuide }: Props) {
   const [showGuide, setShowGuide] = useState(previewGuide);
 
   useEffect(() => {
-    const id = visitorId();
-    const send = (event: string) => {
-      const body = JSON.stringify({
-        api_key: POSTHOG_KEY,
-        event,
-        distinct_id: id,
-        properties: {
-          platform,
-          in_app: inApp ?? "none",
-          source,
-          lang,
-          $current_url: location.href,
-          $referrer: document.referrer || undefined,
-          $process_person_profile: false,
-        },
-      });
-      try {
-        fetch(POSTHOG_URL, { method: "POST", body, keepalive: true, headers: { "Content-Type": "application/json" } }).catch(
-          () => {},
-        );
-      } catch {}
-    };
+    const send = (event: string) => sendEvent(event, { platform, inApp, source, lang });
 
     send("bio_page_view");
 

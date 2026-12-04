@@ -24,7 +24,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="mb-8 text-sm text-red-800 dark:text-red-400">
-            Last updated: November 22, 2026
+            Last updated: December 3, 2026
           </p>
 
           <div className="prose prose-red max-w-none dark:prose-invert">
@@ -36,7 +36,8 @@ export default function PrivacyPolicyPage() {
               identifies players only by a random ID. We do not collect phone
               numbers, addresses, contacts, precise location data, photos, or
               microphone access, and we only receive an email address if you
-              choose to give one when you write to us. The data we handle is: a unique anonymous
+              choose to give one when you write to us or ask to hear when the
+              Android version is out. The data we handle is: a unique anonymous
               device identifier, the display name and avatar you choose, your
               answers during a game (including short typed answers), reports
               you send about other players, feedback and support messages you
@@ -123,6 +124,22 @@ export default function PrivacyPolicyPage() {
                   with anyone. Messages are kept until we have handled them and
                   for as long as they are useful for improving the app; you can
                   ask us to delete them at any time.
+                </p>
+              </div>
+
+              <div id="android-waitlist">
+                <h3 className="mb-2 text-lg font-semibold text-red-950 dark:text-red-200">
+                  Android Launch Email List
+                </h3>
+                <p>
+                  If you leave your email address on our website to hear when
+                  the app is available on Google Play, we store that address,
+                  the link you came from and the page language. We use it only
+                  to send you one email when the Android version is released,
+                  with a link to take yourself off the list. We do not use it for
+                  marketing, do not share or sell it, and do not link it to your
+                  game data. We delete the list once that email has been sent;
+                  you can also ask us to remove your address at any time.
                 </p>
               </div>
 
